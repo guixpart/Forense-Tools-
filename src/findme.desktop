@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=find.me
+GenericName=Forensic Trace Analyzer
+Comment=Reconstrução de rastros forenses a partir de hashes, metadados e lixeira
+Exec=python3 /opt/findme/findme_gui.py
+Icon=utilities-system-monitor
+Terminal=false
+Categories=System;Security;Utility;
